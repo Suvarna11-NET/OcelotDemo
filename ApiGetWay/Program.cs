@@ -28,7 +28,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         ValidAudience = "MyAudience",
         IssuerSigningKey =
             new SymmetricSecurityKey(
-                Encoding.UTF8.GetBytes("ThisIsMySecretKey123456"))
+                    Encoding.UTF8.GetBytes("MySuperSecretKeyForJwtAuthentication12345"))
     };
 });
 

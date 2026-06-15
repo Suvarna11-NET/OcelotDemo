@@ -1,5 +1,15 @@
 [
   {
+    "ContainingType": "CustomerWebApi.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CustomerWebApi.Controllers.CustomerController",
     "Method": "GetCustomers",
     "RelativePath": "api/Customer",
@@ -91,6 +101,16 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomerWebApi.Controllers.CustomerController",
+    "Method": "Get",
+    "RelativePath": "api/Customer/test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   }
 ]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OrderWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff8f725422db1848c3f7db46d6869fdd6d717fe5")]
 [assembly: System.Reflection.AssemblyProductAttribute("OrderWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OrderWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

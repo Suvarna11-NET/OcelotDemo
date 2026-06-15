@@ -1,9 +1,12 @@
 ﻿using CustomerWebApi.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CustomerWebApi.Controllers
 {
+
+    //[Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class CustomerController : ControllerBase
@@ -21,7 +24,16 @@ namespace CustomerWebApi.Controllers
             
 
         }
-
+       
+        
+        
+        [Authorize]
+     
+        [HttpGet("test")]
+        public IActionResult Get()
+        {
+            return Ok("Authorized User");
+        }
         [HttpGet]
         public  ActionResult<IEnumerable<Customer>> GetCustomers()
         {
@@ -55,6 +67,9 @@ namespace CustomerWebApi.Controllers
             return Ok();
         }
 
+
+        [Authorize(Roles = "Admin")]
+        
         [HttpDelete("{customerId:int}")]
         public async Task<ActionResult> Delete(int customerId)
         {

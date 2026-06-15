@@ -3,7 +3,9 @@
     {
       "UpstreamPathTemplate": "/api/Customer",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
-      
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      },
       "DownstreamPathTemplate": "/api/Customer",
       "DownstreamScheme": "https",
       "DownstreamHostAndPorts": [
@@ -16,6 +18,9 @@
     {
       "UpstreamPathTemplate": "/api/Order",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+      },
       "DownstreamPathTemplate": "/api/Order",
       "DownstreamScheme": "https",
       "DownstreamHostAndPorts": [

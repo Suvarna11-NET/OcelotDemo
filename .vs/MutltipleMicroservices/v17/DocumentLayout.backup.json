@@ -3,36 +3,48 @@
   "WorkspaceRootPath": "D:\\Suvarna\\MutltipleMicroservices\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|d:\\suvarna\\mutltiplemicroservices\\apigetway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|solutionrelative:apigetway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|d:\\suvarna\\mutltiplemicroservices\\apigetway\\apigetway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|solutionrelative:apigetway\\apigetway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\errorlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\errorlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|d:\\suvarna\\mutltiplemicroservices\\apigetway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|solutionrelative:apigetway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\errorlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\errorlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\customerwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\customerwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|solutionrelative:customerwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|d:\\suvarna\\mutltiplemicroservices\\apigetway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|solutionrelative:apigetway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3F16B60F-2C46-4BBE-ACE0-E5AD91DAFB05}|CustomerWebApi\\CustomerWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\customerwebapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,20 +63,12 @@
       "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|d:\\suvarna\\mutltiplemicroservices\\apigetway\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{D55F8DD6-DF8A-4C54-9EFB-4626AD5995A2}|ApiGetWay\\ApiGetWay.csproj|solutionrelative:apigetway\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\orderwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\orderwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|solutionrelative:orderwebapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BC427D6C-5255-4AC8-8276-46D83ADA3FB3}|OrderWebApi\\OrderWebApi.csproj|d:\\suvarna\\mutltiplemicroservices\\orderwebapi\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -98,13 +102,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Program.cs",
               "RelativeDocumentMoniker": "CustomerWebApi\\Program.cs",
               "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Program.cs",
               "RelativeToolTip": "CustomerWebApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-13T18:09:46.126Z",
               "IsPinned": true,
@@ -112,55 +116,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "ErrorLogService.cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\ErrorLogService.cs",
               "RelativeDocumentMoniker": "CustomerWebApi\\ErrorLogService.cs",
               "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\ErrorLogService.cs",
               "RelativeToolTip": "CustomerWebApi\\ErrorLogService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-14T18:13:05.619Z",
               "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ApiGetWay",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ApiGetWay.csproj",
-              "RelativeDocumentMoniker": "ApiGetWay\\ApiGetWay.csproj",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ApiGetWay.csproj",
-              "RelativeToolTip": "ApiGetWay\\ApiGetWay.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-15T16:32:25.771Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CustomerController.cs",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\CustomerController.cs",
-              "RelativeDocumentMoniker": "CustomerWebApi\\Controllers\\CustomerController.cs",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\CustomerController.cs",
-              "RelativeToolTip": "CustomerWebApi\\Controllers\\CustomerController.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAA6wCAAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-13T17:41:51.418Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Models\\Customer.cs",
-              "RelativeDocumentMoniker": "CustomerWebApi\\Models\\Customer.cs",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Models\\Customer.cs",
-              "RelativeToolTip": "CustomerWebApi\\Models\\Customer.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAoAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-13T17:42:53.549Z",
               "EditorCaption": ""
             },
             {
@@ -171,53 +136,27 @@
               "RelativeDocumentMoniker": "ApiGetWay\\Program.cs",
               "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\Program.cs",
               "RelativeToolTip": "ApiGetWay\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAkwCcAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-14T12:15:02.629Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ocelot.json",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ocelot.json",
-              "RelativeDocumentMoniker": "ApiGetWay\\ocelot.json",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ocelot.json",
-              "RelativeToolTip": "ApiGetWay\\ocelot.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-14T12:19:53.52Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "ApiGetWay\\appsettings.Development.json",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\appsettings.Development.json",
-              "RelativeToolTip": "ApiGetWay\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-14T16:16:30.684Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\appsettings.json",
               "RelativeDocumentMoniker": "CustomerWebApi\\appsettings.json",
               "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\appsettings.json",
               "RelativeToolTip": "CustomerWebApi\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-06-13T17:49:07.377Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "CustomerWebApi.csproj",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\CustomerWebApi.csproj",
               "RelativeDocumentMoniker": "CustomerWebApi\\CustomerWebApi.csproj",
@@ -231,6 +170,110 @@
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ocelot.json",
+              "RelativeDocumentMoniker": "ApiGetWay\\ocelot.json",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ocelot.json",
+              "RelativeToolTip": "ApiGetWay\\ocelot.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T12:19:53.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CustomerWebApi\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CustomerWebApi\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:41:51.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CustomerWebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CustomerWebApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T18:13:14.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiGetWay",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ApiGetWay.csproj",
+              "RelativeDocumentMoniker": "ApiGetWay\\ApiGetWay.csproj",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\ApiGetWay.csproj",
+              "RelativeToolTip": "ApiGetWay\\ApiGetWay.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-15T18:10:52.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "OrderWebApi\\Program.cs",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Program.cs",
+              "RelativeToolTip": "OrderWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T11:40:31.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "OrderWebApi\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "OrderWebApi\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T11:30:36.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ApiGetWay\\appsettings.Development.json",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\appsettings.Development.json",
+              "RelativeToolTip": "ApiGetWay\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T16:16:30.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CustomerWebApi\\Models\\Customer.cs",
+              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Models\\Customer.cs",
+              "RelativeToolTip": "CustomerWebApi\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:42:53.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "CustomerWebApi\\Properties\\launchSettings.json",
@@ -243,7 +286,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "OrderWebApi\\Properties\\launchSettings.json",
@@ -256,7 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\ApiGetWay\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "ApiGetWay\\Properties\\launchSettings.json",
@@ -269,7 +312,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "OrderWebApi.csproj",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\OrderWebApi.csproj",
               "RelativeDocumentMoniker": "OrderWebApi\\OrderWebApi.csproj",
@@ -282,7 +325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\appsettings.json",
               "RelativeDocumentMoniker": "OrderWebApi\\appsettings.json",
@@ -295,20 +338,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Program.cs",
-              "RelativeDocumentMoniker": "OrderWebApi\\Program.cs",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Program.cs",
-              "RelativeToolTip": "OrderWebApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAYwA0AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T11:40:31.084Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "OrderDbContext .cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\OrderDbContext .cs",
               "RelativeDocumentMoniker": "OrderWebApi\\OrderDbContext .cs",
@@ -321,7 +351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Order.cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Models\\Order.cs",
               "RelativeDocumentMoniker": "OrderWebApi\\Models\\Order.cs",
@@ -334,7 +364,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "OrderDetail.cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Models\\OrderDetail.cs",
               "RelativeDocumentMoniker": "OrderWebApi\\Models\\OrderDetail.cs",
@@ -347,20 +377,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "OrderController.cs",
-              "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Controllers\\OrderController.cs",
-              "RelativeDocumentMoniker": "OrderWebApi\\Controllers\\OrderController.cs",
-              "ToolTip": "D:\\Suvarna\\MutltipleMicroservices\\OrderWebApi\\Controllers\\OrderController.cs",
-              "RelativeToolTip": "OrderWebApi\\Controllers\\OrderController.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T11:30:36.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "CustomerDbContext.cs",
               "DocumentMoniker": "D:\\Suvarna\\MutltipleMicroservices\\CustomerWebApi\\CustomerDbContext.cs",
               "RelativeDocumentMoniker": "CustomerWebApi\\CustomerDbContext.cs",
